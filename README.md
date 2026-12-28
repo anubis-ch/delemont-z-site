@@ -2,7 +2,7 @@
 
 Un jeu de survie dans la vraie ville de Delémont, en 3D, avec des zombies. Il est gratuit et se joue sur ordinateur, dans le navigateur.
 
-**Jouer : https://anubis-ch.github.io/delemont-z/**
+**Jouer : https://anubis-ch.github.io/delemont-z-site/**
 
 ![Delémont Z](img/partage.jpg)
 
