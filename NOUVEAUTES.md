@@ -1,5 +1,9 @@
 # Nouveautés de Delémont Z
 
+## Bêta 0.14.1 : Le titre en entier
+
+- Le titre « Delémont Z » n’est plus coupé pendant le chargement, ni sur les écrans de victoire et de défaite
+
 ## Bêta 0.14 : Les mises à jour s’annoncent
 
 - Quand une nouvelle version est en ligne, le jeu te prévient et te résume ce qui change
