@@ -29,3 +29,11 @@ const R = window.REGLAGES;
 if (R.instagram) { $('reseaux').hidden = false; $('instagram').href = 'https://www.instagram.com/' + R.instagram + '/'; }
 if (R.courriel) { $('courriel').hidden = false; $('courriel').href = 'mailto:' + R.courriel; }
 if (R.youtube) { const a = document.createElement('a'); a.href = R.youtube; a.className = 'bouton'; a.textContent = 'Voir la bande-annonce sur YouTube'; document.querySelector('.film').replaceChildren(a); }
+
+// Les nouveautés : la même liste que dans le jeu (jouer/version.json, écrit par « npm run site »).
+fetch('jouer/version.json', { cache: 'no-cache' }).then((r) => r.json()).then((liste) => {
+  const el = (n, texte) => { const e = document.createElement(n); if (texte) e.textContent = texte; return e; };
+  const bloc = (v) => { const d = el('div'), ul = el('ul'); v.points.forEach((p) => ul.append(el('li', p))); d.append(el('h3', `Bêta ${v.numero} : ${v.titre}`), ul); return d; };
+  const plus = el('details'); plus.append(el('summary', 'Les mises à jour précédentes'), ...liste.slice(1, 6).map(bloc));
+  $('neuf-liste').append(bloc(liste[0]), plus); $('nouveautes').hidden = false;
+}).catch(() => {}); // sans la liste, la section reste cachée

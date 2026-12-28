@@ -73,3 +73,7 @@ footer { background: var(--sapin); color: #e8eadf; padding: 44px var(--marge); f
 /* Sur téléphone, on prévient que le jeu demande un ordinateur. */
 .telephone { display: none; }
 @media (pointer: coarse) and (hover: none) { .telephone { display: block; font-weight: 600; } }
+
+.neuf { padding: clamp(48px, 7vw, 100px) var(--marge); background: var(--sapin); color: #fff; }
+.neuf h2 { margin-bottom: 26px; } .neuf h3 { font: 700 24px/1.2 var(--titre); margin: 20px 0 8px; } .neuf ul { margin: 0; padding-left: 22px; max-width: 70ch; }
+.neuf summary { cursor: pointer; margin: 24px 0; text-decoration: underline; text-underline-offset: 5px; }
