@@ -1,0 +1,40 @@
+DELÉMONT Z — CE QUI VIENT D'AILLEURS
+====================================
+
+Bâtiments et relief : © swisstopo, données ouvertes avec mention de la source.
+https://www.swisstopo.admin.ch
+
+Rues, arbres et lieux : © les contributeurs OpenStreetMap, licence ODbL.
+https://www.openstreetmap.org/copyright
+Les fichiers de carte du jeu (dossier jouer/carte) contiennent des données tirées d'OpenStreetMap,
+transformées pour le jeu ; ces données restent disponibles sous la licence ODbL.
+
+Matières et plantes : Poly Haven, licence CC0 (domaine public).
+https://polyhaven.com
+
+Corps des personnages : MakeHuman, licence CC0 (domaine public).
+http://www.makehumancommunity.org
+
+Moteur 3D : three.js, licence MIT, dont voici le texte :
+
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.

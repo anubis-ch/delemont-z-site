@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delémont Z, le jeu de survie dans la vraie ville de Delémont</title>
+<meta name="description" content="Un jeu de survie en 3D dans la vraie ville de Delémont : relief et bâtiments d'après swisstopo, quatre saisons, cinq survivants. Gratuit, dans le navigateur.">
+<meta property="og:title" content="Delémont Z">
+<meta property="og:description" content="Delémont, six mois après. Un jeu de survie dans la vraie ville.">
+<meta property="og:image" content="https://anubis-ch.github.io/delemont-z/img/partage.jpg">
+<meta property="og:url" content="https://anubis-ch.github.io/delemont-z/">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:locale" content="fr_CH">
+<link rel="icon" href="img/icone.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="saut" href="#contenu">Aller au contenu</a>
+
+<header class="accueil">
+  <img class="fond" src="img/aube.jpg" alt="Un survivant marche dans un pré, dans la brume du matin" fetchpriority="high">
+  <div class="mot">
+    <h1><img src="img/logo.png" alt="Delémont Z" width="1500" height="420"></h1>
+    <p>Six mois ont passé. Les rues sont vides le jour, pas la nuit. Explore la vraie ville, bâtis ta base et trouve comment partir.</p>
+    <p class="actions"><a class="bouton" href="jouer/">Jouer à la bêta</a> <a class="second" href="#film">Voir la bande-annonce</a></p>
+    <p class="telephone">Tu es sur un téléphone : regarde la ville ici, et garde le lien pour jouer sur un ordinateur.</p>
+  </div>
+  <nav class="poteau" aria-label="Sections">
+    <a href="#ville"><b>La ville</b><span>4 saisons</span></a>
+    <a class="gauche" href="#survivants"><b>Les survivants</b><span>5 personnes</span></a>
+    <a href="#survivre"><b>La survie</b><span>chaque nuit</span></a>
+    <a class="gauche" href="#touches"><b>Les touches</b><span>avant de partir</span></a>
+    <a href="#presse"><b>La presse</b><span>images libres</span></a>
+  </nav>
+</header>
+
+<main id="contenu">
+  <section id="film" class="film">
+    <video controls preload="none" playsinline poster="img/affiche-film.jpg"><source src="video/bande-annonce.mp4" type="video/mp4"></video>
+  </section>
+
+  <section id="ville" class="ville">
+    <div class="texte">
+      <h2>Tu connais ces rues</h2>
+      <p>La carte couvre trois kilomètres sur quatre, avec le vrai relief et les vrais bâtiments de Delémont. La vieille ville, le château, la gare, l’hôpital, la patinoire et la chapelle du Vorbourg sont à leur place.</p>
+      <p>Les saisons changent pendant la partie, et la météo avec elles.</p>
+    </div>
+    <figure class="saisons">
+      <div class="cadre"><img src="img/saison-1.jpg" alt="La chapelle du Vorbourg au printemps" id="vue"></div>
+      <div class="choix" role="group" aria-label="Choisir la saison">
+        <button aria-pressed="true" data-n="1" data-nom="au printemps">Printemps</button><button aria-pressed="false" data-n="2" data-nom="en été">Été</button><button aria-pressed="false" data-n="3" data-nom="en automne">Automne</button><button aria-pressed="false" data-n="4" data-nom="en hiver">Hiver</button>
+      </div>
+    </figure>
+    <div class="paire">
+      <figure><img loading="lazy" src="img/ville.jpg" alt="La vieille ville vue du ciel"><figcaption>La vieille ville vue du ciel</figcaption></figure>
+      <figure><img loading="lazy" src="img/chateau.jpg" alt="Le château"><figcaption>Le château</figcaption></figure>
+      <figure><img loading="lazy" src="img/porrentruy.jpg" alt="La porte de Porrentruy"><figcaption>La porte de Porrentruy</figcaption></figure>
+      <figure><img loading="lazy" src="img/gare.jpg" alt="La gare, en automne"><figcaption>La gare, en automne</figcaption></figure>
+      <figure><img loading="lazy" src="img/maurice.jpg" alt="La fontaine Saint-Maurice"><figcaption>La fontaine Saint-Maurice</figcaption></figure>
+      <figure><img loading="lazy" src="img/vierge.jpg" alt="La fontaine de la Vierge"><figcaption>La fontaine de la Vierge</figcaption></figure>
+      <figure><img loading="lazy" src="img/lion.jpg" alt="La fontaine du Lion"><figcaption>La fontaine du Lion</figcaption></figure>
+      <figure><img loading="lazy" src="img/sauvage.jpg" alt="La fontaine du Sauvage, en hiver"><figcaption>La fontaine du Sauvage, en hiver</figcaption></figure>
+      <figure><img loading="lazy" src="img/temple.jpg" alt="Le Temple, en automne"><figcaption>Le Temple, en automne</figcaption></figure>
+      <figure><img loading="lazy" src="img/boule.jpg" alt="La fontaine de la Boule, en été"><figcaption>La fontaine de la Boule, en été</figcaption></figure>
+      <figure><img loading="lazy" src="img/patinoire.jpg" alt="La patinoire, en hiver"><figcaption>La patinoire, en hiver</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="survivants" class="survivants">
+    <h2>Cinq survivants, cinq façons de tenir</h2>
+    <div class="rang" role="group" aria-label="Choisir un survivant"></div>
+    <div class="fiche" aria-live="polite"><img alt="" id="fiche-image"><div><h3 id="fiche-nom"></h3><p id="fiche-metier"></p><p id="fiche-texte"></p><p id="fiche-atout"></p></div></div>
+  </section>
+
+  <section id="survivre" class="survivre">
+    <article><img loading="lazy" src="img/interieur.jpg" alt="Un appartement meublé vu de dessus"><div><h2>Le jour, tu fouilles</h2><p>Entre dans les bâtiments meublés, ramasse de quoi manger, tirer et construire. Démolis un mur s’il te faut des pierres. Un vélo ou une voiture réparée t’emmène plus loin.</p></div></article>
+    <article><img loading="lazy" src="img/construire.jpg" alt="Une base entourée de murs et de tours"><div><h2>Le soir, tu bâtis</h2><p>Murs, portes, piques, mitrailleuses, lance-flammes, scierie, ferme : tout se pose et s’améliore. Les survivants que tu sauves viennent t’aider.</p></div></article>
+    <article><img loading="lazy" src="img/attaque.jpg" alt="Une horde attaque la base la nuit, sous la neige"><div><h2>La nuit, tu tiens</h2><p>Trois niveaux : facile, normal ou difficile. Rôdeurs, coureurs, hurleurs, blindés et mastodontes arrivent par les rues. Si ton quartier général tombe, c’est fini.</p></div></article>
+    <article><img loading="lazy" src="img/voiture.jpg" alt="Une voiture traverse une rue pleine de zombies"><div><h2>Et un jour, tu pars</h2><p>Une radio, une batterie, du carburant, un code d’aiguillage : il reste une locomotive à la gare de Delémont.</p></div></article>
+  </section>
+
+  <section id="touches" class="touches">
+    <div>
+      <h2>Avant de partir</h2>
+      <p>Il faut un ordinateur avec une carte graphique correcte et un navigateur récent, Chrome ou Edge de préférence. Le jeu charge environ 100 Mo la première fois. Il ne marche pas sur téléphone.</p>
+      <p>Le jeu montre du sang et des combats. Il n’est pas fait pour les jeunes enfants.</p>
+      <a class="bouton" href="jouer/">Jouer à la bêta</a>
+    </div>
+    <dl>
+      <div><dt><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></dt><dd>Se déplacer (ou les flèches)</dd></div>
+      <div><dt>Souris</dt><dd>Viser et tirer</dd></div>
+      <div><dt><kbd>Maj</kbd></dt><dd>Courir</dd></div>
+      <div><dt><kbd>E</kbd></dt><dd>Fouiller, ouvrir, démolir</dd></div>
+      <div><dt><kbd>B</kbd></dt><dd>Construire</dd></div>
+      <div><dt><kbd>G</kbd><kbd>C</kbd><kbd>Q</kbd></dt><dd>Deux capacités et l’ulti</dd></div>
+      <div><dt><kbd>M</kbd></dt><dd>Voir la carte</dd></div>
+      <div><dt><kbd>F2</kbd></dt><dd>Survoler la ville</dd></div>
+    </dl>
+  </section>
+
+  <section id="presse" class="presse">
+    <h2>Pour la presse</h2>
+    <p>Delémont Z est un jeu vidéo gratuit et indépendant. Il est en version bêta. Ces images peuvent être publiées avec la mention « Delémont Z ».</p>
+    <p><a class="bouton" href="presse/delemont-z-presse.zip" download>Télécharger les images et le logo</a> <a class="second" id="courriel" hidden>Écrire au créateur</a></p>
+  </section>
+</main>
+
+<footer>
+  <p id="reseaux" hidden><a id="instagram">Delémont Z sur Instagram</a></p>
+  <p>Bâtiments et relief : © swisstopo. Rues et lieux : © les contributeurs <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>. Corps des personnages : MakeHuman (CC0). Matières et plantes : Poly Haven (CC0). Moteur 3D : three.js (MIT). Musiques originales. <a href="LICENCES.txt">Toutes les licences</a></p>
+  <p>Le code de ce jeu est écrit avec une intelligence artificielle, Claude Opus 5.6.</p>
+  <p>Œuvre de fiction. Les commerces, les institutions et les lieux montrés n’ont aucun lien avec ce jeu. Les enseignes sont inventées. Ce site ne pose aucun cookie et ne suit personne.</p>
+</footer>
+<script src="reglages.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
