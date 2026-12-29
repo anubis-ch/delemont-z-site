@@ -23,6 +23,12 @@ Le jeu charge environ 100 Mo la première fois. La partie est sauvegardée dans 
 | `jouer` | Le jeu, prêt à jouer |
 | `presse` | Les images pour la presse |
 
+## Licence
+
+Delémont Z est sous licence [Creative Commons BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.fr). Tu peux y jouer, le copier, le modifier et partager ta version, à deux conditions : citer « Delémont Z » avec un lien, et ne pas en faire un usage commercial.
+
+Les éléments qui viennent d'ailleurs gardent leur propre licence. Le détail est dans [LICENCES.txt](LICENCES.txt), le texte complet dans [LICENSE](LICENSE).
+
 ## Crédits
 
 Bâtiments et relief : © swisstopo. Rues et lieux : © les contributeurs OpenStreetMap (ODbL). Matières et plantes : Poly Haven (CC0). Corps des personnages : MakeHuman (CC0). Moteur 3D : three.js (MIT). Le détail est dans [LICENCES.txt](LICENCES.txt).

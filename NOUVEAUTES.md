@@ -1,5 +1,9 @@
 # Nouveautés de Delémont Z
 
+## Bêta 0.14.2 : À partager et à modifier
+
+- Tu peux maintenant copier, modifier et partager Delémont Z, en citant son nom et sans usage commercial (licence Creative Commons BY-NC 4.0)
+
 ## Bêta 0.14.1 : Le titre en entier
 
 - Le titre « Delémont Z » n’est plus coupé pendant le chargement, ni sur les écrans de victoire et de défaite

@@ -1,5 +1,34 @@
-DELÉMONT Z — CE QUI VIENT D'AILLEURS
-====================================
+DELÉMONT Z — LA LICENCE DU JEU
+==============================
+
+© 2026 Delémont Z (anubis-ch)
+Licence Creative Commons Attribution, pas d'utilisation commerciale, 4.0 International (CC BY-NC 4.0).
+En bref : https://creativecommons.org/licenses/by-nc/4.0/deed.fr
+Texte complet en français : https://creativecommons.org/licenses/by-nc/4.0/legalcode.fr
+Texte complet en anglais : fichier LICENSE
+
+Tu peux :
+- jouer, copier et partager le jeu gratuitement ;
+- le modifier, et partager ta version.
+
+À condition :
+- de citer « Delémont Z », avec un lien vers https://anubis-ch.github.io/delemont-z-site/
+  et vers la licence, et de dire si tu as fait des changements ;
+- de ne pas en faire un usage commercial.
+
+Cela couvre ce qui a été créé pour Delémont Z : le code, les modèles, les personnages, les musiques,
+les bruitages, les textes, les images et la vidéo.
+
+Pour la presse : les médias, même commerciaux, peuvent publier les images du dossier « presse »
+avec la mention « Delémont Z ».
+
+Ce résumé aide à comprendre. En cas de doute, c'est le texte complet de la licence qui compte.
+
+
+CE QUI VIENT D'AILLEURS
+=======================
+
+Ces éléments gardent leur propre licence. Celle du jeu ne leur ajoute aucune limite.
 
 Bâtiments et relief : © swisstopo, données ouvertes avec mention de la source.
 https://www.swisstopo.admin.ch
