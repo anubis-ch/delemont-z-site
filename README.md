@@ -27,6 +27,8 @@ Le jeu charge environ 100 Mo la première fois. La partie est sauvegardée dans 
 
 Delémont Z est sous licence [Creative Commons BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.fr). Tu peux y jouer, le copier, le modifier et partager ta version, à deux conditions : citer « Delémont Z » avec un lien, et ne pas en faire un usage commercial.
 
+Pour modifier le jeu, prends le code source : https://github.com/anubis-ch/delemont-z-code
+
 Les éléments qui viennent d'ailleurs gardent leur propre licence. Le détail est dans [LICENCES.txt](LICENCES.txt), le texte complet dans [LICENSE](LICENSE).
 
 ## Crédits
